@@ -1,0 +1,102 @@
+{
+  "upstreamSha": "d27764b82f7118f674371e6d6e76271d9d606edb",
+  "sourceUrl": "https://codeload.github.com/openai/codex/tar.gz/d27764b82f7118f674371e6d6e76271d9d606edb",
+  "sourceSha256": "a5b35cb05cbeedda98217b089c684eb2c56177e717b3ef9ec01163e9b75cd61e",
+  "patchVersion": "0.160.1-stella.1",
+  "captureReceiptVersion": 1,
+  "hostSkillDiscoveryIsolationVersion": 1,
+  "rustToolchain": "1.95.0",
+  "buildTarget": "aarch64-apple-darwin",
+  "buildProfile": "dev-debug0",
+  "patches": [
+    {
+      "path": "patches/0001-stella-voice.patch",
+      "sha256": "c4ead47f979eaf49680f08dd1b95e011f613826b69c8eb10ac8656a6a767864d"
+    },
+    {
+      "path": "patches/0002-szept-host-skill-isolation.patch",
+      "sha256": "0f1efb8b29510b1c8763743f6e31b0f57e6a17a8114d2030ed1f4e17b9fa27df"
+    }
+  ],
+  "tools": [
+    {
+      "name": "just",
+      "source": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "6574cea774ed4cae12e24b6aa11857de33e80dab4667cf628fd5840df96a2a9d",
+      "version": "just 1.59.0"
+    },
+    {
+      "name": "cargo-nextest",
+      "source": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.150/cargo-nextest-0.9.150-universal-apple-darwin.tar.gz",
+      "sha256": "82a759b4d218d38359424196ab244c470e8f7c7d149c814fbbeef4d67c3c301a",
+      "version": "cargo-nextest 0.9.150 (d225b1daf 2026-10-26)\nrelease: 0.9.150\ncommit-hash: d225b1daf362c1ca8e5e048132618c1a81c57a28\ncommit-date: 2026-10-26\nhost: aarch64-apple-darwin"
+    }
+  ],
+  "bootstrap": {
+    "installer_source": "https://static.rust-lang.org/rustup/archive/1.29.2/aarch64-apple-darwin/rustup-init",
+    "installer_sha256": "f7c7e11eb2e07f006e532a8aaac77b32f4527d305ac386c0c633ca6133d35ca9",
+    "original_manifest_installer_sha256": "ec1b9233e7f72990ecd8e62063fa7f6c3dfc2bec8e97f88bff165f9100ac696a",
+    "official_current_checksum_verified": true,
+    "toolchain": "1.95.0",
+    "original_download_source": "https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init",
+    "installer_version": "1.29.2"
+  },
+  "patchedFiles": {
+    "codex-rs/Cargo.lock": "042eb4a8a11a5fc68f7e8fc4b62558c96583a71ab4042b3462c622cae94af081",
+    "codex-rs/Cargo.toml": "008e44f609b8a9befd71f196c557f09733be282c1ee7561977d255b476f08e3f",
+    "codex-rs/app-server-protocol/src/protocol/common.rs": "b8438e0a00cdfbe98fe37b611dac903570d04b3673d3c656034451aa2b34dbd2",
+    "codex-rs/app-server-protocol/src/protocol/v2/realtime.rs": "69b1d9ff129da66582451b8bf94792bcd83dc61ddcbbd5dc581e3c4fa4d17f48",
+    "codex-rs/app-server/src/bespoke_event_handling.rs": "53983f3f3753288e222b1af72980efd43f93df25ea97215846db7cb2f3cb7541",
+    "codex-rs/app-server/src/extensions.rs": "2d0ed337fd7b0826c7f71d449b318e657579acb06ed0d864e7a4607f14fdd758",
+    "codex-rs/app-server/src/mcp_refresh.rs": "d24967c92b02c4815bce9a1670a6fea97442e413e2a919b69c1a19e0a7cb12c9",
+    "codex-rs/app-server/src/message_processor.rs": "854def0257b1b981cecd2bd53f1cc821b588acb880ec20592b37a05a0fed3ad7",
+    "codex-rs/app-server/src/notification_media.rs": "0844f816e58e66d2408ad512cb749902fbe66907f42ca0e29dbad20d02ee4c4d",
+    "codex-rs/app-server/src/request_processors/turn_processor.rs": "04af02a09acc764b8d64c8d15a3af035c416320c5ec6bd94c4e6b68821e39344",
+    "codex-rs/app-server/src/skills_watcher.rs": "547c603bc144b511eba2abda83d4f67a02e3c66e580e7379ccd29a1afa048735",
+    "codex-rs/app-server/tests/suite/v2/host_skills.rs": "631487b4164af0587e7c57113ab8104bd4988a1add73d83c2e8e267c1519a687",
+    "codex-rs/app-server/tests/suite/v2/realtime_conversation.rs": "42705789908f5d36ad256528e3237bf66b269445e26cdfdd9bdef569c8ac4053",
+    "codex-rs/codex-api/src/endpoint/mod.rs": "92606276781a4c59e3656864ae351e0c7c8295967e98808cf2f43d305e476f5d",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/methods.rs": "5a59b2469c0b2aeef765a60bad2a97f164c56a17906f86d9ce3a821e00b28e8d",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/mod.rs": "744486f3a0688978cd613b327b7bb2cb84bd1ec6f21cc4578ba60d6aca1746fa",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/stella_voice_tests.rs": "e9afb35b0167021289db2ec832f616777d5c381b3dec194fc834467f11f91037",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/transcript_tests.rs": "2fa6908ce915af67a5ff4c4b296f371e53180dad8acae7a6b56f2de024a62376",
+    "codex-rs/codex-api/src/lib.rs": "ffd7376c068890e199e5fc0a0a088f3c46a6c685b8efa2055ef40dc3b904a403",
+    "codex-rs/core/src/codex_thread.rs": "4c3033d3c82703a013eb408a24e2db2c3fd308905a2a058d5bca73555915464a",
+    "codex-rs/core/src/realtime_conversation.rs": "1a7c7d6e80329203588168ddf500c9c47e4f13f7c2f16b6bcf83ce5159a4e83d",
+    "codex-rs/core/src/realtime_conversation/sideband.rs": "b265f8d1895e025f1fc72fbd613f7414d1b33ab9f3b042999c8d35aa46a6a3de",
+    "codex-rs/core/src/realtime_conversation_tests.rs": "cf33a443f5cf7c4e858566eb86740c8fa627957139af027a55e2eb5f67f9e560",
+    "codex-rs/protocol/src/protocol.rs": "e438191b87d683156641ef6151206caa50bb6389cc2726f5b964ddfd063a96ac",
+    "codex-rs/tui/src/app/app_server_event_targets.rs": "37f5851499912af5da24a37873ef27874a01e2d624e7267fd596c4d5a4735595",
+    "codex-rs/tui/src/chatwidget/protocol.rs": "028bfb190bb7059338c93e81a67644b1c6521b19580b002a963ab6d91304c431"
+  },
+  "nativeTestScope": [
+    "codex-api stella_",
+    "codex-app-server stella_voice_",
+    "codex-app-server mcp_refresh lib tests",
+    "codex-app-server host discovery isolation and default-host positive control",
+    "codex-app-server-protocol lib tests",
+    "offline capabilities handshake; no real account/provider"
+  ],
+  "schemaGeneration": "Native writer stable=0 then experimental=1, before native protocol tests and CLI build",
+  "requiredRuntimeComponents": [
+    {
+      "binary": "codex",
+      "package": "codex-cli"
+    },
+    {
+      "binary": "codex-code-mode-host",
+      "package": "codex-code-mode-host"
+    }
+  ],
+  "codeModeHost": {
+    "protocolVersion": 1,
+    "runtime": "embedded V8 with sandbox and embedded ICU",
+    "externalNodeRequired": false,
+    "v8": {
+      "crateVersion": "150.4.0",
+      "releaseBase": "https://github.com/openai/codex/releases/download/rusty-v8-v150.4.0/",
+      "trustedReleaseManifests": "third_party/v8/rusty_v8_150_4_0_release_manifests.sha256",
+      "releaseManifest": "rusty_v8_ptrcomp_sandbox_release_aarch64-apple-darwin.sha256"
+    }
+  }
+}

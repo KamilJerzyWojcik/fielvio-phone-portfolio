@@ -1,0 +1,4 @@
+CaptionVox Mobile Runtime
+Includes adaptations of OpenAI Codex, Copyright OpenAI, licensed under Apache License 2.0.
+The upstream revision, patched source fingerprints and scope of adaptations are recorded in PROVENANCE.json.
+This experimental port is not an official OpenAI iOS SDK.

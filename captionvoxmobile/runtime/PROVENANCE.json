@@ -1,0 +1,26 @@
+{
+  "upstreamSha": "d27764b82f7118f674371e6d6e76271d9d606edb",
+  "patchVersion": "0.160.1-stella.1",
+  "sourceUrl": "https://codeload.github.com/openai/codex/tar.gz/d27764b82f7118f674371e6d6e76271d9d606edb",
+  "sourceSha256": "a5b35cb05cbeedda98217b089c684eb2c56177e717b3ef9ec01163e9b75cd61e",
+  "license": "Apache-2.0",
+  "portScope": "Extracted device-code auth, request shaping, voice catalog and v3 wire receipt semantics. No CLI/core/app-server/tool executors are linked. This adapter is a new experimental implementation, not an upstream supported iOS package.",
+  "derivedFrom": {
+    "codex-rs/login/src/device_code_auth.rs": "a66f531d5cc5257ba99ec796f69e02f78bab1812bbde57b5aa809237910b3829",
+    "codex-rs/login/src/oauth/client.rs": "dd68af96c58415d85521debb6136ebf1ed1f86658a903af4144a3dda6d71ccdd",
+    "codex-rs/login/src/auth/manager.rs": "01cb49b1cca566dddc47def60b52848da0717c7de6a33d8b7160b6fc4cafd881",
+    "codex-rs/codex-api/src/endpoint/realtime_call.rs": "b08ffff66ba728d5275e52d5ac04b976a49b5eb1eb8efad9dd65ccafc49271b3",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/methods.rs": "5a59b2469c0b2aeef765a60bad2a97f164c56a17906f86d9ce3a821e00b28e8d",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/methods_frameless_bidi.rs": "e678b750f9ebd12f0fb28f01029f094f7c2f0316641adb82a09dd84fde6b5a99",
+    "codex-rs/codex-api/src/endpoint/realtime_websocket/protocol_frameless_bidi.rs": "faa6826b1884ccceb564e8bb6bd60048f7900ffcc5b50fcacbd840b03a173515",
+    "codex-rs/protocol/src/protocol.rs": "e438191b87d683156641ef6151206caa50bb6389cc2726f5b964ddfd063a96ac",
+    "codex-rs/core/src/realtime_conversation.rs": "1a7c7d6e80329203588168ddf500c9c47e4f13f7c2f16b6bcf83ce5159a4e83d"
+  },
+  "notImplemented": [
+    "Desktop workspace/enterprise routing",
+    "Optional desktop attestation",
+    "Public API key fallback",
+    "Tool execution and delegation executors"
+  ],
+  "serviceAccessVerified": false
+}

@@ -1,0 +1,24 @@
+import("//webrtc.gni")
+rtc_static_library("captionvox_media") {
+  complete_static_lib = true
+  defines = [ "CAPTIONVOX_IOS_MEDIA=1" ]
+  sources = ["captionvox_media.mm", "application_adm.cc", "application_adm.h", "captionvox_media.h", "output_only_adm.mm", "output_only_adm.h"]
+  output_name = "CaptionVoxMedia"
+  frameworks = [ "AudioToolbox.framework", "AVFoundation.framework" ]
+  deps = [
+    "//api:array_view", "//api:set_local_description_observer_interface", "//api:set_remote_description_observer_interface",
+    "//api:create_modular_peer_connection_factory", "//api:enable_media", "//api:peer_connection_interface",
+    "//api:make_ref_counted", "//api:scoped_refptr",
+    "//api/audio:audio_device",
+    "//api/audio_codecs:builtin_audio_decoder_factory", "//api/audio_codecs:builtin_audio_encoder_factory",
+    "//api/environment:environment_factory", "//api:rtc_stats_api",
+    "//rtc_base:logging", "//third_party/jsoncpp", "//rtc_base:threading", "//rtc_base:ssl_adapter",
+  ]
+}
+
+# A real link exercises GN's implicit C++ and Rust runtime dependencies. They
+# are separate from a complete_static_lib and must be packaged explicitly.
+executable("captionvox_media_link_check") {
+  sources = [ "media_link_check.cc" ]
+  deps = [ ":captionvox_media" ]
+}

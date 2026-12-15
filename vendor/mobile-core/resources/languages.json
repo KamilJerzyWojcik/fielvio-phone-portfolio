@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "translationAnchor": "en",
+  "languages": [
+    {"code":"en","name":"English","nativeName":"English","decimal":".","grouping":",","preview":"This is a CaptionVox voice sample. Listen to the clear, natural translation and choose the voice you prefer."},
+    {"code":"pl","name":"Polish","nativeName":"Polski","decimal":",","grouping":" ","preview":"To jest próbka głosu CaptionVox. Posłuchaj wyraźnego, naturalnego tłumaczenia i wybierz głos, który Ci odpowiada."},
+    {"code":"de","name":"German","nativeName":"Deutsch","decimal":",","grouping":".","preview":"Dies ist eine Stimmprobe von CaptionVox. Hören Sie sich die klare, natürliche Übersetzung an und wählen Sie Ihre bevorzugte Stimme."},
+    {"code":"fr","name":"French","nativeName":"Français","decimal":",","grouping":" ","preview":"Voici un exemple de voix CaptionVox. Écoutez cette traduction claire et naturelle, puis choisissez la voix que vous préférez."},
+    {"code":"es","name":"Spanish","nativeName":"Español","decimal":",","grouping":".","preview":"Esta es una muestra de voz de CaptionVox. Escucha la traducción clara y natural y elige la voz que prefieras."},
+    {"code":"it","name":"Italian","nativeName":"Italiano","decimal":",","grouping":".","preview":"Questo è un esempio di voce di CaptionVox. Ascolta la traduzione chiara e naturale e scegli la voce che preferisci."},
+    {"code":"pt","name":"Portuguese","nativeName":"Português","decimal":",","grouping":".","preview":"Esta é uma amostra de voz do CaptionVox. Ouça a tradução clara e natural e escolha a voz que prefere."},
+    {"code":"nl","name":"Dutch","nativeName":"Nederlands","decimal":",","grouping":".","preview":"Dit is een stemvoorbeeld van CaptionVox. Luister naar de heldere, natuurlijke vertaling en kies de stem die je prettig vindt."},
+    {"code":"cs","name":"Czech","nativeName":"Čeština","decimal":",","grouping":" ","preview":"Toto je ukázka hlasu CaptionVox. Poslechněte si srozumitelný a přirozený překlad a vyberte si hlas, který vám vyhovuje."},
+    {"code":"uk","name":"Ukrainian","nativeName":"Українська","decimal":",","grouping":" ","preview":"Це зразок голосу CaptionVox. Послухайте чіткий, природний переклад і виберіть голос, який вам подобається."},
+    {"code":"ro","name":"Romanian","nativeName":"Română","decimal":",","grouping":".","preview":"Aceasta este o mostră de voce CaptionVox. Ascultă traducerea clară și naturală și alege vocea pe care o preferi."}
+  ]
+}

@@ -1,0 +1,15 @@
+.build/
+__pycache__/
+Build/
+Artifacts/
+runtime/target/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+Resources/Generated/
+Resources/Assets.xcassets/Contents.json
+Resources/Assets.xcassets/AppIcon.appiconset/
+Resources/Assets.xcassets/BrandIcon.imageset/
+Resources/Privacy/
+*.ipa
+*.xcarchive

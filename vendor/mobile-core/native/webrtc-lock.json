@@ -1,0 +1,8 @@
+{
+  "repository": "https://webrtc.googlesource.com/src.git",
+  "revision": "3bdd69e14b221e45eaccb8a75f98ff8930c8968b",
+  "build_revision": "dcfbfb3307995747c34073cb12031317cd5e61e2",
+  "depot_tools_revision": "23239db8570fe61d2b7c078c2a63aea7e1cca08d",
+  "deps_sha256": "4b0413debd019b681eba5d7895fbe99f83d375a89ff471f6bbe3a6250134d5c6",
+  "abi_version": 1
+}

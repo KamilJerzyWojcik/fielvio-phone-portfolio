@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "captionvox-calling",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-09-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "CALLS", "class_name": "CallingInstallation" }] },
+  "migrations": [{ "tag": "calling-v1", "new_sqlite_classes": ["CallingInstallation"] }],
+  "observability": { "enabled": false },
+  "vars": { "CALLS_DESTINATION_POLICY": "eu", "CALLS_MAX_DURATION_SECONDS": "600", "CALLS_SETUP_TIMEOUT_SECONDS": "45" }
+}

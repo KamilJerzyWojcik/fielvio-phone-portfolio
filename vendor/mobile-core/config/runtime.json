@@ -1,0 +1,31 @@
+{
+  "sample_rate": 24000,
+  "frame_ms": 20,
+  "maximum_input_seconds": 0.2,
+  "maximum_input_age_seconds": 1,
+  "maximum_original_audio_seconds": 2,
+  "live_model": "gpt-live-1-codex",
+  "live_voice": "sol",
+  "live_protocol": "v3",
+  "maximum_startup_attempts": 3,
+  "startup_seconds": 15,
+  "startup_cleanup_seconds": 8,
+  "startup_episode_seconds": 75,
+  "startup_backoff_seconds": [
+    1,
+    2
+  ],
+  "preflight_seconds": 5,
+  "rpc_seconds": 5,
+  "drain_min_seconds": 7,
+  "drain_max_seconds": 12,
+  "drain_quiet_seconds": 2,
+  "receipt_seconds": 8,
+  "stop_seconds": 35,
+  "codex_binary": "runtime/codex",
+  "codex_auth_home": "~/Library/Application Support/CaptionVox/Codex",
+  "codex_runtime_sha256": "cfb45cd9ed0607b57163a5cce226e4fb51d5630f4c30846137b49dd3bedf63ce",
+  "codex_code_mode_host_sha256": "a17a106e0a134e6ac9eefeed4873556707373cd9e308dc531ec849468d0a9593",
+  "codex_patch_version": "0.160.1-stella.1",
+  "codex_host_skill_isolation_version": 1
+}
